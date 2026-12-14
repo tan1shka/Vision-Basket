@@ -1,2 +1,2 @@
-# Vision-Basket
-AI-powered fruit freshness detection and nutritional quality index system using Computer Vision and Machine Learning.
+# Vision Basket — Final
+Upload ZIP in Colab, extract, cd into vision_basket_final, install requirements, run app.py and use Colab port 5000 preview. First analysis downloads CLIP weights from Hugging Face (internet required). CLIP is a separate pretrained recognition gate, not a guarantee; uncertain images are rejected. Random Forest uses original six features and scikit-learn 1.6.1; no scaler needed. Nutrition is the supplied CSV, including mean-imputed values. NQI is not a percentage or freshness-adjusted. Inventory features are proposed only. Camera input uses device file capture where supported; desktop browsers may show file picker. Do not use visual freshness as a food safety guarantee.
